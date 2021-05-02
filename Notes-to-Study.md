@@ -8,6 +8,17 @@ Data consistency model:
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel
 
+Presigned URLS:
+
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html#PresignedUrlUploadObject-LimitCapabilities
+
+Object versionining
+
+https://jayendrapatil.com/aws-s3-object-versioning/
+
+
+
+
 
 
 
