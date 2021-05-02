@@ -16,6 +16,8 @@ Object versionining
 
 https://jayendrapatil.com/aws-s3-object-versioning/
 
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html
+
 Object Life Cycle
 
 https://jayendrapatil.com/aws-s3-object-lifecycle-management/
