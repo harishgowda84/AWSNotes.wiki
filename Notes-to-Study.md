@@ -1,0 +1,13 @@
+**S3:**
+
+Basic reading:
+
+https://jayendrapatil.com/aws-simple-storage-service-s3-overview/#AWS_Simple_Storage_Service_S3
+
+Data consistency model:
+
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel
+
+
+
+
