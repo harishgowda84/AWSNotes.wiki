@@ -24,6 +24,10 @@ https://jayendrapatil.com/aws-s3-object-lifecycle-management/
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/lifecycle-transition-general-considerations.html
 
+Object Lock:
+
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock-overview.html
+
 
 
 
