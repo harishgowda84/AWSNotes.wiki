@@ -8,6 +8,10 @@ Data consistency model:
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel
 
+Data Encryption:
+
+https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html
+
 Presigned URLS:
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/using-presigned-url.html#PresignedUrlUploadObject-LimitCapabilities
