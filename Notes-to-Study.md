@@ -1,3 +1,10 @@
+EBS:
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-io-characteristics.html
+
+
+
+
 **S3:**
 
 Basic reading:
