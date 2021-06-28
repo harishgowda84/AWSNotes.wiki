@@ -12,3 +12,9 @@
 * SQS/SNS/Kinesis
 * Miscellanous
 
+So what is tough according to me
+
+* Route 53/Cloudfront
+* VPC
+* ECS/EBS
+* ECS
