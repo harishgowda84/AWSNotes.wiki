@@ -1,3 +1,10 @@
+EC2:
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
+
+
+
+
 EBS:
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Storage.html
