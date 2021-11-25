@@ -14,6 +14,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/snapshot-lifecycle.html
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using_cloudwatch_ebs.html
+
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-io-characteristics.html
 
