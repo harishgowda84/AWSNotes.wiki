@@ -2,6 +2,8 @@ EC2:
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html
+
 
 
 
