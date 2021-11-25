@@ -6,6 +6,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AmazonEBS.html
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volumes.html
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volume-types.html
+
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-io-characteristics.html
 
 
