@@ -1,5 +1,7 @@
 EBS:
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Storage.html
+
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-io-characteristics.html
 
 
