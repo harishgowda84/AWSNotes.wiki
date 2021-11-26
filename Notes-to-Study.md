@@ -4,6 +4,12 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ComponentsAMIs.html
+
+
+
 
 
 
