@@ -10,6 +10,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ComponentsAMIs.html
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/virtualization_types.html
 
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/dedicated-hosts-overview.html
+
 
 
 
